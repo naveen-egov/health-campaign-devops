@@ -16,3 +16,7 @@ domain_name: "test-hcm.digit.org"
 
 # Replace with the name you want to give to your S3 bucket which is used to store the terraform states
 terraform_state_bucket_name: "hcm-demo-tfstate-01"
+
+# Name of the S3 bucket for the filestore service. Terraform creates it.
+# Globally unique: lowercase letters, numbers and hyphens
+filestore_bucket_name: "hcm-demo-filestore-naveen-01"
