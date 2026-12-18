@@ -4,7 +4,7 @@ on:
   push:
     branches: 
       - master
-      - release-githubactions
+      - update-release-github-actions
       
   workflow_dispatch:
     inputs:
